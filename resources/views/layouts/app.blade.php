@@ -69,12 +69,6 @@
                 <i class="fas fa-money-bill-wave w-5"></i> Paiements
             </a>
 
-            <!-- ✅ HADI ZADNAHA -->
-            <a href="{{ route('suivi.index') }}"
-               class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-blue-700 transition {{ request()->routeIs('suivi.*') ? 'bg-blue-700' : '' }}">
-                <i class="fas fa-tasks w-5"></i> Suivi paiements
-            </a>
-
             <a href="{{ route('depenses.index') }}"
                class="flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-blue-700 transition {{ request()->routeIs('depenses.*') ? 'bg-blue-700' : '' }}">
                 <i class="fas fa-receipt w-5"></i> Dépenses
@@ -138,5 +132,6 @@
     </main>
 </div>
 
+@stack('scripts')
 </body>
 </html>
